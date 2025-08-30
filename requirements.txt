@@ -1,0 +1,18 @@
+# Core Computer Vision & ML
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
+numpy==1.26.4
+openai-whisper==20250625
+
+# System Control & Automation
+PyAutoGUI==0.9.54
+
+# Audio Input
+sounddevice==0.5.2
+scipy==1.16.1
+
+# macOS GUI
+rumps==0.4.0
+
+# Testing
+pytest~=8.4.1
