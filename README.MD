@@ -13,7 +13,6 @@
     <img src="https://img.shields.io/badge/OpenCV-4.x-green?style=for-the-badge&logo=opencv" alt="OpenCV">
     <img src="https://img.shields.io/badge/MediaPipe-0.10-red?style=for-the-badge&logo=google" alt="MediaPipe">
     <img src="https://img.shields.io/badge/Whisper-OpenAI-purple?style=for-the-badge&logo=openai" alt="Whisper">
-    <img src="https://img.shields.io/badge/Platform-macOS-lightgrey?style=for-the-badge&logo=apple" alt="macOS">
 </p>
 
 ---
@@ -64,6 +63,7 @@ The application can understand the following gestures and voice commands, which 
 | Copy               | *(none)*        | `copy`                 |
 | Paste              | *(none)*        | `paste`                |
 | Save               | *(none)*        | `save`                 |
+| Find               | *(none)*        | `search`               |
 
 ---
 
@@ -95,7 +95,7 @@ Gestures/
 │   ├── voice_commander.py    # Handles microphone input and speech-to-text
 │   └── system_controller.py  # Translates commands to OS-level actions
 ├── tests                     # Various testing scripts
-├── main.py                   # Main application entry point (rumps app)
+├── main.py                   # Main application entry point
 ├── requirements.txt          # Python dependencies
 ├── icon.png                  # Application icon
 └── README.md                 # This file
